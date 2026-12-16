@@ -6,6 +6,8 @@
 ![Pygame](https://img.shields.io/badge/Pygame-2.0+-green.svg)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
+link báo cáo: https://docs.google.com/document/d/1HJAxq8u1177mL0dc58-X9eL3I7yBRzvQEKC0rDF8BZk/edit?tab=t.0
+
 ## 📖 Giới Thiệu
 
 Đây là game cờ vua được xây dựng bằng **Python** và **Pygame**, tích hợp AI sử dụng thuật toán **Negamax với cắt tỉa Alpha-Beta** để tìm nước đi tối ưu.
