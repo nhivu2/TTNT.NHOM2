@@ -146,17 +146,6 @@ AI sử dụng thuật toán **Negamax** (biến thể của Minimax) kết hợ
 
 ---
 
-## 👥 Thành Viên Nhóm
-
-| STT | Họ và Tên | Vai trò |
-|-----|-----------|---------|
-| 1 | Vũ Tiến Khang | Team Lead, Core Logic, AI |
-| 2 | Lại Hải Nam | GUI, Integration |
-| 3 | Mai Văn Hưng | Game Engine, Testing |
-| 4 | Nguyễn Huy Hoàng | AI Evaluation, Documentation |
-
----
-
 ## 📸 Screenshots
 
 ```
